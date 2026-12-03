@@ -1,0 +1,8 @@
+{
+  "main_pipe_per_meter": 80,
+  "lateral_pipe_per_meter": 15,
+  "dripper_each": 4,
+  "valve_each": 500,
+  "filter": 2500,
+  "fertilizer_tank": 3500
+}

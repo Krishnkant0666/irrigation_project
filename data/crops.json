@@ -1,0 +1,17 @@
+{
+  "tomatoes": {
+    "row_spacing": 1.5,
+    "plant_spacing": 0.45,
+    "water_lph": 2
+  },
+  "almonds": {
+    "row_spacing": 6,
+    "plant_spacing": 5,
+    "water_lph": 8
+  },
+  "wheat": {
+    "row_spacing": 0.25,
+    "plant_spacing": 0.1,
+    "water_lph": 1
+  }
+}
